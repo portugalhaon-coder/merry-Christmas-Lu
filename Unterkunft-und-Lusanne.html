@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>merry christmas Lu</title>
+    <!-- Lädt Pacifico (Überschrift) und Courgette (geschwungener Fließtext) -->
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #ffc2d1;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath fill='%23ff8fab' fill-opacity='0.45' d='M30 45.5l-2.2-2C19.8 36.2 14.5 31.4 14.5 25.5 14.5 20.7 18.3 17 23 17c2.7 0 5.3 1.3 7 3.3 1.7-2 4.3-3.3 7-3.3 4.7 0 8.5 3.7 8.5 8.5 0 5.9-5.3 10.7-13.3 18l-2.2 2z'/%3E%3C/svg%3E");
+            font-family: 'Courgette', cursive;
+            margin: 0;
+            padding: 40px 20px;
+            color: #4a1525;
+        }
+
+        .page-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .text-card {
+            background-color: rgba(255, 255, 255, 0.92);
+            border: 3px solid #ffffff;
+            border-radius: 25px;
+            padding: 35px 40px;
+            max-width: 720px;
+            margin: 0 auto 45px auto;
+            box-shadow: 0 10px 30px rgba(201, 24, 74, 0.15);
+            text-align: center;
+        }
+
+        .text-card h1 {
+            font-family: 'Pacifico', cursive;
+            color: #c9184a;
+            font-size: 2.6rem;
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+
+        .text-card p {
+            font-size: 1.2rem; /* Courgette wirkt in 1.2rem besonders harmonisch */
+            line-height: 1.75;
+            margin: 0;
+        }
+
+        /* Sauberes Raster mit exakt gerader Unterkante */
+        .photo-collage {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .photo-collage img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+            border-radius: 18px;
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 20px rgba(201, 24, 74, 0.2);
+            transition: transform 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        .photo-collage img:last-child {
+            grid-column: 1 / -1;
+            height: 360px;
+        }
+
+        .photo-collage img:hover {
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .photo-collage {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .photo-collage img {
+                height: 180px;
+            }
+            .photo-collage img:last-child {
+                height: 240px;
+            }
+        }
+
+        .fancy-button {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .fancy-button a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 320px;
+            max-width: 90vw;
+            padding: 18px 20px;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: sans-serif;
+            color: #ffffff;
+            text-decoration: none;
+            background: linear-gradient(45deg, #ff1493, #ff4b2b);
+            border: 3px solid #ffffff;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(201, 24, 74, 0.4);
+            transition: all 0.25s ease;
+        }
+
+        .fancy-button a:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(201, 24, 74, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        
+        <div class="text-card">
+            <h1>Our Trip to Lausanne ❤</h1>
+            <p>
+                Mit London ist ja leider nichts geworden, Lausanne (Schweiz) kommt aber meiner Meinung nach von der Schönheit echt nah ran. 
+                Zug, Hotel (Breakfast inkl.) und Tickets für das Finale der Frauen beim Figure Skating sind gebucht. 
+                Freue mich mega auf den Trip! Hab schon mal nach weiteren Activities gesucht, 
+                aber den restlichen Wochenendplan können wir gemeinsam entscheiden :) 
+                Love youuuuuuuuuuuuuuuu ❤
+            </p>
+        </div>
+
+        <!-- Deine 7 Bilder (Bildnamen unverändert gelassen) -->
+        <div class="photo-collage">
+            <img src="ummer 9.png" alt="Nummer 1">
+            <img src="nummer 3.png" alt="Nummer 3">
+            <img src="nummer 4.png" alt="Nummer 4">
+            <img src="nummer 5.png" alt="Nummer 5">
+            <img src="nummer 6.png" alt="Nummer 6">
+            <img src="nummer 7.png" alt="Nummer 7">
+            <img src="nummer 8.png" alt="Nummer 8">
+        </div>
+
+        <div class="fancy-button">
+            <a href="yessss.html">Back ❤</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

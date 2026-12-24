@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>merry christmas Lu</title>
+    <!-- Lädt die verspielte Schreibschrift (Pacifico) und die moderne Schrift (Poppins) -->
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #ffc2d1;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath fill='%23ff8fab' fill-opacity='0.45' d='M30 45.5l-2.2-2C19.8 36.2 14.5 31.4 14.5 25.5 14.5 20.7 18.3 17 23 17c2.7 0 5.3 1.3 7 3.3 1.7-2 4.3-3.3 7-3.3 4.7 0 8.5 3.7 8.5 8.5 0 5.9-5.3 10.7-13.3 18l-2.2 2z'/%3E%3C/svg%3E");
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        #heart-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .floating-heart {
+            position: absolute;
+            bottom: -50px;
+            user-select: none;
+            animation: floatUp linear forwards;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        h2 {
+            font-family: 'Pacifico', cursive;
+            color: #c9184a;
+            font-size: 3rem;
+            text-shadow: 2px 2px 0px #ffffff;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 10;
+        }
+
+        iframe {
+            border-radius: 20px;
+            border: 5px solid #ffffff;
+            box-shadow: 0 10px 25px rgba(201, 24, 74, 0.25);
+            max-width: 95%;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Das fehlende CSS für deinen Button */
+        .fancy-button {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 30px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .fancy-button a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 350px;
+            max-width: 90vw;
+            box-sizing: border-box;
+            padding: 18px 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background: linear-gradient(45deg, #ff1493, #ff4b2b);
+            border: 3px solid #ffffff;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(201, 24, 74, 0.4);
+            transition: all 0.25s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .fancy-button a:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(201, 24, 74, 0.6);
+            background: linear-gradient(45deg, #ff4b2b, #ff1493);
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body> 
+    <div id="heart-container"></div>
+
+    <div style="text-align: center;">
+        <h2>
+            were going to LUsanne:)
+        </h2>
+
+        <iframe
+            width="700"
+            height="415"
+            src="https://www.youtube.com/embed/psjBV1WBqpU"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="fancy-button">
+        <a href="Unterkunft-und-Lusanne.html">tap to see details</a>
+    </div>
+
+    <script>
+        const container = document.getElementById('heart-container');
+        const colors = ['#ff0000', '#dc143c', '#ffffff', '#ff69b4', '#ffb6c1', '#c71585'];
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('floating-heart');
+            heart.innerHTML = '❤';
+
+            heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 30 + 15) + 'px';
+            
+            const duration = Math.random() * 4 + 3;
+            heart.style.animationDuration = duration + 's';
+
+            container.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createHeart, 250);
+    </script>
+</body>
+</html>

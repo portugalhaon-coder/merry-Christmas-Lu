@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>merry christmas Lu</title>
+    <style>
+        #Springer {
+    transition: transform 0.25s ease, box-shadow 0.25s ease; /* Verhindert träges Gleiten beim Springen */
+    z-index: 999; /* Bleibt beim Springen immer über Bildern und Text */
+}
+        body {
+            text-align: center;
+            font-family: sans-serif;
+            background-color: #bcd6dc; /* Exaktes Hellblau aus deinem Bild */
+            margin: 0;
+            padding: 30px 20px;
+        }
+
+        h1, h2, img {
+            position: relative;
+            z-index: 10;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            max-width: 90%;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        .fancy-button {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 25px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .fancy-button a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 350px;
+            max-width: 90vw;
+            box-sizing: border-box;
+            padding: 18px 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background: linear-gradient(45deg, #ff1493, #ff4b2b);
+            border: 3px solid #ffffff;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(255, 20, 147, 0.4);
+            transition: all 0.25s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .fancy-button a:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(255, 20, 147, 0.6);
+            background: linear-gradient(45deg, #ff4b2b, #ff1493);
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <h1>
+        He´s sad just because of you!
+    </h1>
+
+    <img src="sadbearrrr.png" alt="Sad Bear">
+
+    <h2>
+        My boyfriend is the best giftgiver as well as the most handsome and smart guy ever. Let me see it!
+    </h2>
+
+    <div class="fancy-button">
+        <a href="yessss.html">I fully agree</a>
+        <a href="unclickable.html" id="Springer">dont even try disagreeing.</a>
+    </div>
+
+    <script>
+        const variable = document.getElementById("Springer");
+
+        function moveButton() {
+            variable.style.position = "fixed";
+            variable.style.left = Math.random() * 70 + "%";
+            variable.style.top = Math.random() * 80 + "%";
+        }
+
+        variable.addEventListener("mouseenter", moveButton);
+        variable.addEventListener("touchstart", function(event) {
+            event.preventDefault();
+            moveButton();
+        }, { passive: false });
+    </script>
+</body>
+</html>
